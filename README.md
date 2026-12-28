@@ -41,7 +41,8 @@ else's. Entries are grouped, not ranked. Corrections and additions are welcome, 
 
 ## AI-assisted
 
-- [humanify](https://github.com/jehna/humanify) - Uses a language model to rename identifiers and make deobfuscated code readable. Check its output against the input; names are suggestions, not recovered facts.
+- [Stormbreaker](https://github.com/x64vbhv/stormbreaker) - ⚠️ Anti-obfuscation agent skill that recovers real logic by execution, coverage and differential proof instead of trusting decoy code. Authorized artifacts only; executes samples only in a controlled environment. Works with Claude Code, Codex, Cursor, OpenCode, and other agents that read the SKILL.md format. Install: `npx skills add x64vbhv/stormbreaker`. MIT.
+-  [humanify](https://github.com/jehna/humanify) - Uses a language model to rename identifiers and make deobfuscated code readable. Check its output against the input; names are suggestions, not recovered facts.
 
 ## Malware sandboxes
 
